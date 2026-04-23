@@ -1,0 +1,20 @@
+{
+  "auto_connect": false,
+  "preferred_port": "COM3",
+  "baud_rate": 115200,
+  "auto_home_on_connect": false,
+  "auto_start_queue": false,
+  "conveyor_enabled": true,
+  "conveyor_auto_mode": false,
+  "conveyor_mode": "distance",
+  "conveyor_distance_mm": 120.0,
+  "conveyor_feedrate": 300,
+  "conveyor_run_seconds": 0.0,
+  "delay_after_print_seconds": 0.25,
+  "delay_after_conveyor_seconds": 0.25,
+  "prime_duration_seconds": 8.0,
+  "safe_x": 0.0,
+  "safe_y": 0.0,
+  "xy_speed_override_enabled": true,
+  "xy_feedrate": 3000
+}

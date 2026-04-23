@@ -1,0 +1,79 @@
+[
+  {
+    "id": "401b5bf4fe",
+    "name": "Plane",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\401b5bf4fe\\IMG_5436.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\401b5bf4fe\\planeclean_filled.gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "f2b997ea48",
+    "name": "Rocket",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\f2b997ea48\\IMG_5437.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\f2b997ea48\\rocketclean_filled.gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "8fd9787e57",
+    "name": "Duck",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\8fd9787e57\\IMG_5443.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\8fd9787e57\\duckclean_filled.gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "843bb5f485",
+    "name": "Wrench",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\843bb5f485\\IMG_5440.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\843bb5f485\\wrenchclean_filled (1).gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "7c8a0b52e5",
+    "name": "Lightning",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\7c8a0b52e5\\IMG_5420 (1).jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\7c8a0b52e5\\lightningclean (1)_filled (2).gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "fa81960444",
+    "name": "Heart",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\fa81960444\\IMG_5439.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\fa81960444\\heartclean_filled.gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "e8d6eef345",
+    "name": "Mickey",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\e8d6eef345\\IMG_5308 (1).jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\e8d6eef345\\mickey3_filled.gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "d1f7855f2f",
+    "name": "Rebels",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\d1f7855f2f\\IMG_5441.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\d1f7855f2f\\rebelsclean_filled.gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "bbfda23014",
+    "name": "UVU Letters",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\bbfda23014\\IMG_5455.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\bbfda23014\\UVULetters.gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "51b0b79a7c",
+    "name": "Dolphin",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\51b0b79a7c\\IMG_5450.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\51b0b79a7c\\dolphinclean_filled.gcode",
+    "estimated_time_seconds": 0
+  },
+  {
+    "id": "1efc189c7c",
+    "name": "Bunny",
+    "image_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\1efc189c7c\\IMG_5456.jpeg",
+    "gcode_path": "C:\\Users\\tyrit\\Documents\\Solidworks\\Pancake\\pancake_printer_app\\data\\designs\\1efc189c7c\\bunnyclean_filled.gcode",
+    "estimated_time_seconds": 0
+  }
+]

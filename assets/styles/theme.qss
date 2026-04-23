@@ -1,0 +1,86 @@
+QMainWindow, QWidget {
+    background-color: #121417;
+    color: #f3f4f6;
+    font-family: Segoe UI;
+    font-size: 10.5pt;
+}
+
+QLabel {
+    color: #f3f4f6;
+}
+
+QPushButton {
+    background-color: #1f2937;
+    color: #f9fafb;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+QPushButton:hover {
+    background-color: #2b3646;
+}
+
+QPushButton:pressed {
+    background-color: #111827;
+}
+
+QFrame#DesignCard {
+    background-color: #1a1f26;
+    border: 1px solid #2c3644;
+    border-radius: 16px;
+}
+
+QLabel#DesignName {
+    font-size: 12pt;
+    font-weight: 600;
+}
+
+QLabel#DesignMeta {
+    color: #9ca3af;
+}
+
+QListWidget, QTextEdit, QScrollArea, QGroupBox {
+    background-color: #1a1f26;
+    border: 1px solid #2c3644;
+    border-radius: 12px;
+}
+
+QProgressBar {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: #60a5fa;
+    border-radius: 8px;
+}
+
+QPushButton#EmergencyButton {
+    background-color: #b91c1c;
+    border: 1px solid #ef4444;
+    font-weight: 700;
+}
+
+QPushButton#EmergencyButton:hover {
+    background-color: #dc2626;
+}
+
+QFrame#DesignCard {
+    background-color: #1a1f26;
+    border: 1px solid #2c3644;
+    border-radius: 16px;
+}
+
+QFrame#DesignCard:hover {
+    border: 1px solid #60a5fa;
+    background-color: #202631;
+}
+
+QFrame#ManualControls {
+    background-color: #1a1f26;
+    border: 1px solid #2c3644;
+    border-radius: 10px;
+}
